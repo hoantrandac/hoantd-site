@@ -71,7 +71,7 @@ function findTag(html, cls) {
 
 export function parseShop(html) {
   // Mỗi ô sản phẩm bắt đầu bằng một thẻ có data-game_id
-  const starts = [...html.matchAll(/<div\s[^>]*data-game_id="(\d+)"[^>]*>/g)];
+  const starts = [...html.matchAll(/<\w+\s[^>]*data-game_id="(\d+)"[^>]*>/g)];
   return starts.map((m, i) => {
     const c = html.slice(m.index, starts[i + 1]?.index ?? html.length);
     const titleTag = findTag(c, "title");
@@ -92,8 +92,16 @@ export function parseShop(html) {
 
 async function main() {
   console.log(`Đọc shop ${SHOP} ...`);
-  const html = await get(SHOP + "/");
-  const items = parseShop(html).filter((a) => a.id && a.url && a.title);
+  // itch.io đôi khi trả về biến thể trang không có lưới sản phẩm -> thử lại vài lần
+  let html = "", items = [];
+  for (let attempt = 1; attempt <= 3 && !items.length; attempt++) {
+    if (attempt > 1) {
+      console.warn(`  Lần ${attempt - 1} không thấy asset, thử lại sau 10 giây...`);
+      await sleep(10000);
+    }
+    html = await get(SHOP + "/");
+    items = parseShop(html).filter((a) => a.id && a.url && a.title);
+  }
   if (!items.length) {
     const title = pick(html, /<title>([\s\S]*?)<\/title>/) || "(không có title)";
     console.error(`Trang shop trả về ${html.length} ký tự, title: ${decode(title)}`);
