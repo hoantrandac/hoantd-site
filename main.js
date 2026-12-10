@@ -1,9 +1,13 @@
-// Hiển thị nội dung từ assets.js. Thường không cần sửa file này.
+// Hiển thị nội dung từ assets.js + itch-data.js. Thường không cần sửa file này.
 (function () {
   const site = window.SITE || {};
-  const assets = window.ASSETS || [];
+  const itch = window.ITCH || null;
+  const assets = (itch && itch.assets) || window.ASSETS || [];
 
-  // Điền thông tin chung
+  const esc = (s) =>
+    String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // Thông tin chung
   document.querySelectorAll("[data-site]").forEach((el) => {
     const v = site[el.dataset.site];
     if (v) el.textContent = v;
@@ -12,81 +16,70 @@
     const v = site[el.dataset.siteHref];
     if (v) el.href = v;
   });
-  if (site.name) document.title = `${site.name} — ${site.tagline || "Game assets"}`;
 
-  // Ảnh bìa tự tạo khi chưa có ảnh: khối pixel màu theo tên asset
-  const palettes = [
-    ["#2b1e3f", "#7b4dff", "#ff5fa2", "#ffd166"],
-    ["#10302a", "#1fa37a", "#8be04e", "#f4f1bb"],
-    ["#1b2540", "#3a6df0", "#5ad1ff", "#e8f4ff"],
-    ["#3a1a14", "#e0502b", "#ffb347", "#fff1c1"],
-  ];
-  function hash(s) {
-    let h = 0;
-    for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-    return h;
+  // Số liệu nhanh ở hero
+  const stats = document.getElementById("stats");
+  if (stats && assets.length) {
+    const free = assets.filter((a) => a.free).length;
+    const maxSale = Math.max(0, ...assets.map((a) => parseInt(String(a.sale || "").replace(/\D/g, "")) || 0));
+    stats.innerHTML = [
+      `<b>${assets.length}</b> gói asset`,
+      free ? `<b>${free}</b> gói miễn phí` : "",
+      maxSale ? `Đang sale đến <b>-${maxSale}%</b>` : "",
+    ].filter(Boolean).map((s) => `<span>${s}</span>`).join("");
   }
-  function placeholder(title, i) {
-    const p = palettes[i % palettes.length];
-    let h = hash(title);
-    const cells = [];
-    const n = 12;
-    for (let y = 0; y < 8; y++) {
-      for (let x = 0; x < n; x++) {
-        h = (h * 1103515245 + 12345) >>> 0;
-        const r = (h >>> 16) % 100;
-        if (r < 40 + y * 6) {
-          const color = p[1 + (r % 3)];
-          cells.push(`<rect x="${x}" y="${y}" width="1" height="1" fill="${color}" opacity="${(0.35 + (r % 60) / 100).toFixed(2)}"/>`);
-        }
-      }
-    }
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n} 8" shape-rendering="crispEdges"><rect width="${n}" height="8" fill="${p[0]}"/>${cells.join("")}</svg>`;
-    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
-  }
-
-  const esc = (s) =>
-    String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   // Lưới asset
   const grid = document.getElementById("grid");
-  function render(filter) {
-    grid.innerHTML = assets
-      .map((a, i) => ({ a, i }))
-      .filter(({ a }) => !filter || (a.tags || []).includes(filter))
-      .map(({ a, i }) => {
-        const cover = a.cover || placeholder(a.title, i);
-        const isFree = /^free$|^0|miễn phí/i.test(a.price || "");
-        const embed = a.itchEmbedId
-          ? `<iframe class="embed" src="https://itch.io/embed/${encodeURIComponent(a.itchEmbedId)}" width="100%" height="167" frameborder="0" loading="lazy" title="${esc(a.title)} trên itch.io"></iframe>`
-          : "";
-        return `
-        <article class="card">
-          <a class="cover" href="${esc(a.itchUrl)}" target="_blank" rel="noopener">
-            <img src="${esc(cover)}" alt="${esc(a.title)}" loading="lazy" />
-            <span class="price ${isFree ? "free" : ""}">${esc(a.price)}</span>
-          </a>
-          <div class="card-body">
-            <h3>${esc(a.title)}</h3>
-            <p>${esc(a.description)}</p>
-            <div class="tags">${(a.tags || []).map((t) => `<span>${esc(t)}</span>`).join("")}</div>
-            ${embed}
-            <a class="btn btn-primary btn-block" href="${esc(a.itchUrl)}" target="_blank" rel="noopener">
-              ${isFree ? "Tải trên itch.io" : "Mua trên itch.io"}
-            </a>
+  function card(a) {
+    const url = a.url || a.itchUrl;
+    const cover = a.cover
+      ? `<img src="${esc(a.cover)}" alt="${esc(a.title)}" loading="lazy" ${a.gif ? `data-still="${esc(a.cover)}" data-gif="${esc(a.gif)}"` : ""} />`
+      : `<div class="no-cover">${esc(a.title)}</div>`;
+    const price = a.free
+      ? `<span class="now">Miễn phí</span><span class="badge free">FREE</span>`
+      : `<span class="now">${esc(a.price)}</span>${a.originalPrice ? `<s>${esc(a.originalPrice)}</s>` : ""}${a.sale ? `<span class="badge sale">${esc(a.sale)}</span>` : ""}`;
+    return `
+      <article class="card">
+        <a class="cover" href="${esc(url)}" target="_blank" rel="noopener">${cover}</a>
+        <div class="card-body">
+          <h3><a href="${esc(url)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
+          <p>${esc(a.description)}</p>
+          <div class="tags">${(a.categories || []).filter((c) => c !== "Free").map((t) => `<span>${esc(t)}</span>`).join("")}</div>
+          <div class="buy">
+            <div class="price">${price}</div>
+            <a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="noopener">${a.free ? "Tải về" : "Mua"}</a>
           </div>
-        </article>`;
-      })
-      .join("");
+        </div>
+      </article>`;
+  }
+  function render(filter) {
+    grid.innerHTML = assets.filter((a) => !filter || (a.categories || []).includes(filter)).map(card).join("");
   }
 
-  // Bộ lọc theo thẻ
+  // GIF chỉ chạy khi rê chuột (đỡ tốn băng thông)
+  grid.addEventListener("mouseover", (e) => {
+    const img = e.target.closest(".card")?.querySelector("img[data-gif]");
+    if (img && img.src !== img.dataset.gif) img.src = img.dataset.gif;
+  });
+  grid.addEventListener("mouseout", (e) => {
+    const c = e.target.closest(".card");
+    if (!c || c.contains(e.relatedTarget)) return;
+    const img = c.querySelector("img[data-gif]");
+    if (img) img.src = img.dataset.still;
+  });
+
+  // Bộ lọc theo nhóm
   const filters = document.getElementById("filters");
-  const tags = [...new Set(assets.flatMap((a) => a.tags || []))];
+  const order = ["Icons", "Characters & Monsters", "UI & Visual Novel", "Maps & Backgrounds", "Free", "Khác"];
+  const cats = [...new Set(assets.flatMap((a) => a.categories || []))].sort((x, y) => order.indexOf(x) - order.indexOf(y));
   let active = "";
   function renderFilters() {
-    filters.innerHTML = ["", ...tags]
-      .map((t) => `<button type="button" class="${t === active ? "on" : ""}" data-tag="${esc(t)}">${t ? esc(t) : "Tất cả"}</button>`)
+    filters.innerHTML = ["", ...cats]
+      .map((t) => {
+        const n = t ? assets.filter((a) => (a.categories || []).includes(t)).length : assets.length;
+        return `<button type="button" class="${t === active ? "on" : ""}" data-tag="${esc(t)}">${t ? esc(t) : "Tất cả"} <small>${n}</small></button>`;
+      })
       .join("");
   }
   filters.addEventListener("click", (e) => {
@@ -98,6 +91,12 @@
   });
   renderFilters();
   render("");
+
+  // Thời điểm cập nhật dữ liệu
+  const upd = document.getElementById("updated");
+  if (upd && itch && itch.updated) {
+    upd.textContent = "Dữ liệu từ itch.io, cập nhật " + new Date(itch.updated).toLocaleString("vi-VN", { dateStyle: "medium", timeStyle: "short" });
+  }
 
   // Liên hệ
   const email = document.getElementById("email");

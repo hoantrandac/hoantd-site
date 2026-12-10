@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HoanTD — Pixel art & game assets</title>
-  <meta name="description" content="Sprite, tileset, UI kit và hiệu ứng cho game 2D. Mua trên itch.io." />
+  <title>hoantdz — Wuxia & Xianxia game assets</title>
+  <meta name="description" content="Icon, nhân vật, quái vật, UI và bản đồ kiếm hiệp – tu tiên cho game 2D. Mua trên itch.io." />
 
   <!-- Open Graph: ảnh xem trước khi chia sẻ link lên Facebook / Discord -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hoantd.io.vn/" />
-  <meta property="og:title" content="HoanTD — Pixel art & game assets" />
-  <meta property="og:description" content="Sprite, tileset, UI kit và hiệu ứng cho game 2D. Mua trên itch.io." />
+  <meta property="og:title" content="hoantdz — Wuxia & Xianxia game assets" />
+  <meta property="og:description" content="Icon, nhân vật, quái vật, UI và bản đồ kiếm hiệp – tu tiên cho game 2D. Mua trên itch.io." />
   <meta property="og:image" content="https://hoantd.io.vn/img/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -19,7 +19,7 @@
 </head>
 <body>
   <header class="nav">
-    <a class="brand" href="#top"><span class="brand-mark"></span><span data-site="name">HoanTD</span></a>
+    <a class="brand" href="#top"><span class="brand-mark"></span><span data-site="name">hoantdz</span></a>
     <nav>
       <a href="#assets">Asset</a>
       <a href="#about">Giới thiệu</a>
@@ -29,13 +29,14 @@
 
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Game assets · itch.io</p>
-      <h1 data-site="tagline">Pixel art & game assets cho indie dev</h1>
+      <p class="eyebrow">Wuxia · Xianxia · Game assets</p>
+      <h1 data-site="tagline">Eastern fantasy. Made for your game.</h1>
       <p class="lead" data-site="intro"></p>
       <div class="hero-actions">
         <a class="btn btn-primary" data-site-href="itchShop" target="_blank" rel="noopener">Ghé shop itch.io →</a>
         <a class="btn btn-ghost" href="#assets">Xem asset</a>
       </div>
+      <div class="stats" id="stats"></div>
       <div class="pixels" aria-hidden="true"></div>
     </section>
 
@@ -45,19 +46,20 @@
         <div class="filters" id="filters" role="toolbar" aria-label="Lọc theo thẻ"></div>
       </div>
       <div class="grid" id="grid"></div>
+      <p class="updated" id="updated"></p>
     </section>
 
     <section id="about" class="section about">
       <h2>Về mình</h2>
       <div class="about-grid">
         <p>
-          Mình là <strong data-site="name">HoanTD</strong>, làm asset cho game 2D. Mỗi gói đều có
-          file nguồn, bản xem trước và hướng dẫn dùng trong Unity, Godot, GameMaker.
+          Mình là <strong data-site="name">hoantdz</strong>, chuyên làm art 2D phong cách Á Đông cho game
+          kiếm hiệp, tu tiên, visual novel và tabletop RPG. Có cả gói HD lẫn pixel art.
         </p>
         <ul class="perks">
-          <li>✔ Dùng cho dự án thương mại</li>
-          <li>✔ Cập nhật miễn phí khi có bản mới</li>
-          <li>✔ Nhận làm asset theo yêu cầu</li>
+          <li>✔ Có gói miễn phí và bản mẫu để thử trước</li>
+          <li>✔ Bundle tiết kiệm: Mega, Worlds &amp; Encounters, Classic Starter</li>
+          <li>✔ Hỗ trợ Godot, RPG Maker, Ren'Py, VTT</li>
         </ul>
       </div>
     </section>
@@ -71,11 +73,12 @@
   </main>
 
   <footer class="footer">
-    <span>© <span id="year"></span> <span data-site="name">HoanTD</span></span>
+    <span>© <span id="year"></span> <span data-site="name">hoantdz</span></span>
     <span>hoantd.io.vn</span>
   </footer>
 
   <script src="assets.js"></script>
+  <script src="itch-data.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

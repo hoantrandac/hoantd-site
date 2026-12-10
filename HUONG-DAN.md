@@ -1,12 +1,13 @@
 # Hướng dẫn đưa hoantd.io.vn lên mạng
 
-## 1. Sửa nội dung
-Chỉ cần sửa file `assets.js`:
-- `SITE.itchShop`: link shop của bạn, ví dụ `https://hoantd.itch.io`
-- `SITE.socials`: các mạng xã hội (bỏ `//` ở đầu dòng để bật)
-- `ASSETS`: mỗi khối `{ ... }` là một asset. `itchUrl` là link trang asset trên itch.io.
-- Ảnh bìa: bỏ ảnh vào thư mục `img/` rồi ghi `cover: "img/ten-anh.png"`. Để trống thì trang tự tạo ảnh màu.
-- Widget itch.io (tuỳ chọn): itch.io → Edit game → Distribute → Embed game, lấy số ID trong link `itch.io/embed/123456` và điền vào `itchEmbedId`.
+## 1. Nội dung tự động từ itch.io
+- Danh sách asset (tên, mô tả, ảnh bìa, giá, % giảm giá) được **tự lấy từ https://hoantdz.itch.io**
+  vào file `itch-data.js`. Đừng sửa tay file này.
+- Sau khi đưa lên GitHub, **GitHub Actions tự chạy mỗi ngày lúc 7h sáng** (giờ VN): có asset mới
+  hoặc đổi giá thì tự commit, trang tự cập nhật. Không có gì thay đổi thì không commit.
+- Muốn cập nhật ngay: GitHub → tab **Actions** → "Cập nhật asset từ itch.io" → **Run workflow**.
+- Hoặc chạy tay trên máy: `node scripts/fetch-itch.mjs` rồi commit + push.
+- Thông tin chung (tên, câu giới thiệu, email, mạng xã hội) sửa trong `assets.js`.
 
 ## 2. Đưa lên GitHub Pages
 1. Đăng ký / đăng nhập https://github.com.
@@ -19,6 +20,8 @@ Chỉ cần sửa file `assets.js`:
    Lần đầu GitHub sẽ hỏi đăng nhập — bạn tự đăng nhập trên trình duyệt.
 4. Trên GitHub: repo → **Settings** → **Pages** → Source: **Deploy from a branch**, Branch: `main`, thư mục `/ (root)` → **Save**.
 5. Cùng trang đó, ô **Custom domain** ghi `hoantd.io.vn` → **Save**.
+6. Repo → **Settings** → **Actions** → **General** → mục *Workflow permissions* chọn
+   **Read and write permissions** → **Save** (để bot được phép tự commit dữ liệu mới).
 
 ## 3. Thêm bản ghi DNS ở P.A Việt Nam
 Vào trang DNS của hoantd.io.vn → "Cấu hình bản ghi tên miền". Bấm **Thêm bản ghi** cho từng dòng, xong bấm **Lưu cấu hình**:
