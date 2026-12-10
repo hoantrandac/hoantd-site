@@ -97,7 +97,9 @@ async function main() {
   if (!items.length) {
     const title = pick(html, /<title>([\s\S]*?)<\/title>/) || "(không có title)";
     console.error(`Trang shop trả về ${html.length} ký tự, title: ${decode(title)}`);
-    console.error(html.replace(/\s+/g, " ").slice(0, 600));
+    const i = html.search(/game_cell|game_grid|data-game_id/);
+    console.error(`data-game_id xuất hiện ${(html.match(/data-game_id/g) || []).length} lần; vị trí game_cell/grid: ${i}`);
+    console.error(html.replace(/\s+/g, " ").slice(Math.max(0, i - 200), i + 1200));
     throw new Error("Không tìm thấy asset nào — có thể itch.io đã đổi giao diện hoặc chặn máy chủ này.");
   }
   console.log(`Tìm thấy ${items.length} asset. Lấy chi tiết từng gói (chậm để tránh bị chặn)...`);
