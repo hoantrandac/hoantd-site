@@ -9,36 +9,15 @@
 - Hoặc chạy tay trên máy: `node scripts/fetch-itch.mjs` rồi commit + push.
 - Thông tin chung (tên, câu giới thiệu, email, mạng xã hội) sửa trong `assets.js`.
 
-## 2. Đưa lên GitHub Pages
-1. Đăng ký / đăng nhập https://github.com.
-2. Bấm **New repository**, đặt tên `hoantd-site`, chọn **Public**, KHÔNG tick tạo README → **Create repository**.
-3. Mở Terminal trong thư mục này và chạy (thay `<username>` bằng tên GitHub của bạn):
-   ```bash
-   git remote add origin https://github.com/<username>/hoantd-site.git
-   git push -u origin main
-   ```
-   Lần đầu GitHub sẽ hỏi đăng nhập — bạn tự đăng nhập trên trình duyệt.
-4. Trên GitHub: repo → **Settings** → **Pages** → Source: **Deploy from a branch**, Branch: `main`, thư mục `/ (root)` → **Save**.
-5. Cùng trang đó, ô **Custom domain** ghi `hoantd.io.vn` → **Save**.
-6. Repo → **Settings** → **Actions** → **General** → mục *Workflow permissions* chọn
-   **Read and write permissions** → **Save** (để bot được phép tự commit dữ liệu mới).
+## 2. Trạng thái hiện tại (đã làm xong)
+- Repo: https://github.com/hoantrandac/hoantd-site (public), GitHub Pages bật từ branch `main`.
+- Tên miền `hoantd.io.vn` đã gắn vào Pages; Actions có quyền ghi để tự commit dữ liệu mới.
+- DNS ở P.A: 4 bản ghi A (185.199.108–111.153) cho `@` và CNAME `www` → `hoantrandac.github.io`.
+- Xem lịch sử tự cập nhật: https://github.com/hoantrandac/hoantd-site/actions
 
-## 3. Thêm bản ghi DNS ở P.A Việt Nam
-Vào trang DNS của hoantd.io.vn → "Cấu hình bản ghi tên miền". Bấm **Thêm bản ghi** cho từng dòng, xong bấm **Lưu cấu hình**:
-
-| Host | Loại  | Giá trị                | TTL  |
-|------|-------|------------------------|------|
-| @    | A     | 185.199.108.153        | 3600 |
-| @    | A     | 185.199.109.153        | 3600 |
-| @    | A     | 185.199.110.153        | 3600 |
-| @    | A     | 185.199.111.153        | 3600 |
-| www  | CNAME | `<username>.github.io` | 3600 |
-
-Nếu ô Host không nhận `@` thì để trống.
-
-## 4. Kiểm tra
-- Đợi 5–30 phút (có khi vài giờ), mở https://hoantd.io.vn
-- GitHub → Settings → Pages: khi thấy "DNS check successful", tick **Enforce HTTPS**.
+## 3. Nếu workflow báo lỗi
+GitHub sẽ gửi email khi lần chạy hằng ngày thất bại. Dữ liệu cũ trên trang vẫn giữ nguyên.
+Thường do itch.io đổi giao diện — mở log trong tab Actions, phần "Lấy dữ liệu từ itch.io".
 
 ## Cập nhật sau này
 Sửa file rồi chạy:
