@@ -70,7 +70,12 @@ async function main() {
   console.log(`Đọc shop ${SHOP} ...`);
   const html = await get(SHOP + "/");
   const items = parseShop(html).filter((a) => a.id && a.url && a.title);
-  if (!items.length) throw new Error("Không tìm thấy asset nào — có thể itch.io đã đổi giao diện.");
+  if (!items.length) {
+    const title = pick(html, /<title>([\s\S]*?)<\/title>/) || "(không có title)";
+    console.error(`Trang shop trả về ${html.length} ký tự, title: ${decode(title)}`);
+    console.error(html.replace(/\s+/g, " ").slice(0, 600));
+    throw new Error("Không tìm thấy asset nào — có thể itch.io đã đổi giao diện hoặc chặn máy chủ này.");
+  }
   console.log(`Tìm thấy ${items.length} asset. Lấy chi tiết từng gói (chậm để tránh bị chặn)...`);
 
   for (const a of items) {
