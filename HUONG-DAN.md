@@ -9,6 +9,12 @@
 - Hoặc chạy tay trên máy: `node scripts/fetch-itch.mjs` rồi commit + push.
 - Thông tin chung (tên, câu giới thiệu, email, mạng xã hội) sửa trong `assets.js`.
 
+## Nền item bay
+- Hai ảnh `img/bg-near.webp` và `img/bg-far.webp` ghép từ 22 icon của bộ **Wuxia Life Professions 6000**
+  (thu nhỏ còn 96–128px, nên không lộ file gốc). Danh sách icon nằm trong `scripts/make-bg.py`.
+- Đổi icon: sửa danh sách `NEAR` / `FAR` trong script rồi chạy
+  `/tmp/imgvenv/bin/python scripts/make-bg.py` (cần Pillow).
+
 ## 2. Trạng thái hiện tại (đã làm xong)
 - Repo: https://github.com/hoantrandac/hoantd-site (public), GitHub Pages bật từ branch `main`.
 - Tên miền `hoantd.io.vn` đã gắn vào Pages; Actions có quyền ghi để tự commit dữ liệu mới.

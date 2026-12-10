@@ -48,7 +48,7 @@ function categorize(title, tags) {
   const byTitle = RULES.filter(([, re]) => re.test(title.toLowerCase())).map(([c]) => c);
   if (byTitle.length) return byTitle;
   const byTags = RULES.filter(([, re]) => re.test(tags.join(" "))).map(([c]) => c);
-  return byTags.length ? byTags : ["Khác"];
+  return byTags.length ? byTags : ["Other"];
 }
 
 // Đọc thuộc tính của một thẻ HTML, không phụ thuộc thứ tự thuộc tính

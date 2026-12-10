@@ -23,9 +23,9 @@
     const free = assets.filter((a) => a.free).length;
     const maxSale = Math.max(0, ...assets.map((a) => parseInt(String(a.sale || "").replace(/\D/g, "")) || 0));
     stats.innerHTML = [
-      `<b>${assets.length}</b> gói asset`,
-      free ? `<b>${free}</b> gói miễn phí` : "",
-      maxSale ? `Đang sale đến <b>-${maxSale}%</b>` : "",
+      `<b>${assets.length}</b> asset packs`,
+      free ? `<b>${free}</b> free` : "",
+      maxSale ? `Up to <b>${maxSale}% off</b>` : "",
     ].filter(Boolean).map((s) => `<span>${s}</span>`).join("");
   }
 
@@ -37,7 +37,7 @@
       ? `<img src="${esc(a.cover)}" alt="${esc(a.title)}" loading="lazy" ${a.gif ? `data-still="${esc(a.cover)}" data-gif="${esc(a.gif)}"` : ""} />`
       : `<div class="no-cover">${esc(a.title)}</div>`;
     const price = a.free
-      ? `<span class="now">Miễn phí</span><span class="badge free">FREE</span>`
+      ? `<span class="now">Free</span>`
       : `<span class="now">${esc(a.price)}</span>${a.originalPrice ? `<s>${esc(a.originalPrice)}</s>` : ""}${a.sale ? `<span class="badge sale">${esc(a.sale)}</span>` : ""}`;
     return `
       <article class="card">
@@ -48,7 +48,7 @@
           <div class="tags">${(a.categories || []).filter((c) => c !== "Free").map((t) => `<span>${esc(t)}</span>`).join("")}</div>
           <div class="buy">
             <div class="price">${price}</div>
-            <a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="noopener">${a.free ? "Tải về" : "Mua"}</a>
+            <a class="btn ${a.free ? "btn-jade" : "btn-gold"}" href="${esc(url)}" target="_blank" rel="noopener">${a.free ? "Download" : "Buy now"}</a>
           </div>
         </div>
       </article>`;
@@ -71,14 +71,14 @@
 
   // Bộ lọc theo nhóm
   const filters = document.getElementById("filters");
-  const order = ["Icons", "Characters & Monsters", "UI & Visual Novel", "Maps & Backgrounds", "Free", "Khác"];
+  const order = ["Icons", "Characters & Monsters", "UI & Visual Novel", "Maps & Backgrounds", "Free", "Other"];
   const cats = [...new Set(assets.flatMap((a) => a.categories || []))].sort((x, y) => order.indexOf(x) - order.indexOf(y));
   let active = "";
   function renderFilters() {
     filters.innerHTML = ["", ...cats]
       .map((t) => {
         const n = t ? assets.filter((a) => (a.categories || []).includes(t)).length : assets.length;
-        return `<button type="button" class="${t === active ? "on" : ""}" data-tag="${esc(t)}">${t ? esc(t) : "Tất cả"} <small>${n}</small></button>`;
+        return `<button type="button" class="${t === active ? "on" : ""}" data-tag="${esc(t)}">${t ? esc(t) : "All"} <small>${n}</small></button>`;
       })
       .join("");
   }
@@ -95,7 +95,7 @@
   // Thời điểm cập nhật dữ liệu
   const upd = document.getElementById("updated");
   if (upd && itch && itch.updated) {
-    upd.textContent = "Dữ liệu từ itch.io, cập nhật " + new Date(itch.updated).toLocaleString("vi-VN", { dateStyle: "medium", timeStyle: "short" });
+    upd.textContent = "Synced from itch.io · " + new Date(itch.updated).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
   }
 
   // Liên hệ

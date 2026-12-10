@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>hoantdz — Wuxia & Xianxia game assets</title>
-  <meta name="description" content="Icon, nhân vật, quái vật, UI và bản đồ kiếm hiệp – tu tiên cho game 2D. Mua trên itch.io." />
+  <meta name="description" content="Eastern fantasy game art: HD & pixel icons, characters, monsters, UI and maps for wuxia and xianxia games. Available on itch.io." />
 
-  <!-- Open Graph: ảnh xem trước khi chia sẻ link lên Facebook / Discord -->
+  <!-- Open Graph: link preview on Facebook / Discord / X -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hoantd.io.vn/" />
   <meta property="og:title" content="hoantdz — Wuxia & Xianxia game assets" />
-  <meta property="og:description" content="Icon, nhân vật, quái vật, UI và bản đồ kiếm hiệp – tu tiên cho game 2D. Mua trên itch.io." />
+  <meta property="og:description" content="Eastern fantasy game art: HD & pixel icons, characters, monsters, UI and maps. Available on itch.io." />
   <meta property="og:image" content="https://hoantd.io.vn/img/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -18,55 +18,58 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Drifting item background (two parallax layers) -->
+  <div class="bg-layer bg-far" aria-hidden="true"></div>
+  <div class="bg-layer bg-near" aria-hidden="true"></div>
+
   <header class="nav">
     <a class="brand" href="#top"><span class="brand-mark"></span><span data-site="name">hoantdz</span></a>
     <nav>
-      <a href="#assets">Asset</a>
-      <a href="#about">Giới thiệu</a>
-      <a href="#contact">Liên hệ</a>
+      <a href="#assets">Packs</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Wuxia · Xianxia · Game assets</p>
+      <p class="eyebrow">Wuxia · Xianxia · Game Assets</p>
       <h1 data-site="tagline">Eastern fantasy. Made for your game.</h1>
       <p class="lead" data-site="intro"></p>
       <div class="hero-actions">
-        <a class="btn btn-primary" data-site-href="itchShop" target="_blank" rel="noopener">Ghé shop itch.io →</a>
-        <a class="btn btn-ghost" href="#assets">Xem asset</a>
+        <a class="btn btn-gold btn-lg" data-site-href="itchShop" target="_blank" rel="noopener">Visit the shop</a>
+        <a class="btn btn-stone btn-lg" href="#assets">Browse packs</a>
       </div>
       <div class="stats" id="stats"></div>
-      <div class="pixels" aria-hidden="true"></div>
     </section>
 
     <section id="assets" class="section">
       <div class="section-head">
-        <h2>Asset đang bán</h2>
-        <div class="filters" id="filters" role="toolbar" aria-label="Lọc theo thẻ"></div>
+        <h2>Asset packs</h2>
+        <div class="filters" id="filters" role="toolbar" aria-label="Filter by category"></div>
       </div>
       <div class="grid" id="grid"></div>
       <p class="updated" id="updated"></p>
     </section>
 
     <section id="about" class="section about">
-      <h2>Về mình</h2>
+      <h2>About</h2>
       <div class="about-grid">
         <p>
-          Mình là <strong data-site="name">hoantdz</strong>, chuyên làm art 2D phong cách Á Đông cho game
-          kiếm hiệp, tu tiên, visual novel và tabletop RPG. Có cả gói HD lẫn pixel art.
+          I'm <strong data-site="name">hoantdz</strong>, and I make Eastern-fantasy 2D art for martial-arts
+          adventures, cultivation RPGs, visual novels and tabletop worlds — in both HD and pixel art.
         </p>
         <ul class="perks">
-          <li>✔ Có gói miễn phí và bản mẫu để thử trước</li>
-          <li>✔ Bundle tiết kiệm: Mega, Worlds &amp; Encounters, Classic Starter</li>
-          <li>✔ Hỗ trợ Godot, RPG Maker, Ren'Py, VTT</li>
+          <li><span class="perk-icon">✦</span> Free packs &amp; samples to try first</li>
+          <li><span class="perk-icon">✦</span> Money-saving bundles: Mega, Worlds &amp; Encounters, Classic Starter</li>
+          <li><span class="perk-icon">✦</span> Ready for Godot, RPG Maker, Ren'Py &amp; VTTs</li>
         </ul>
       </div>
     </section>
 
     <section id="contact" class="section contact">
-      <h2>Liên hệ</h2>
-      <p>Cần asset riêng hoặc có câu hỏi? Gửi mail cho mình:</p>
+      <h2>Contact</h2>
+      <p>Questions about a pack? Get in touch:</p>
       <a class="email" id="email" href="#"></a>
       <div class="socials" id="socials"></div>
     </section>
@@ -74,7 +77,7 @@
 
   <footer class="footer">
     <span>© <span id="year"></span> <span data-site="name">hoantdz</span></span>
-    <span>hoantd.io.vn</span>
+    <span>Prices and purchases are handled on itch.io.</span>
   </footer>
 
   <script src="assets.js"></script>

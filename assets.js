@@ -8,8 +8,8 @@ window.SITE = {
   name: "hoantdz",
   tagline: "Eastern fantasy. Made for your game.",
   intro:
-    "Mình làm art 2D cho game kiếm hiệp, tu tiên, visual novel và tabletop: " +
-    "icon HD & pixel, nhân vật, quái vật, giao diện và bản đồ.",
+    "2D art for martial-arts adventures, cultivation RPGs, visual novels and tabletop worlds. " +
+    "HD and pixel icons, characters, monsters, interfaces and maps.",
   itchShop: "https://hoantdz.itch.io",
   email: "contact@hoantd.io.vn",
   socials: [
