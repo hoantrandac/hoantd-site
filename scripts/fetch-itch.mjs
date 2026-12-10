@@ -4,7 +4,7 @@
 // Không cần cài thư viện (Node 18+).
 
 import { writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 
 const SHOP = (process.argv[2] || process.env.ITCH_SHOP || "https://hoantdz.itch.io").replace(/\/$/, "");
@@ -51,18 +51,42 @@ function categorize(title, tags) {
   return byTags.length ? byTags : ["Khác"];
 }
 
-function parseShop(html) {
-  const cells = html.split(/<div[^>]*data-game_id="/).slice(1);
-  return cells.map((c) => {
-    const id = +pick(c, /^(\d+)"/);
-    const url = pick(c, /href="([^"]+)"[^>]*class="title game_link"/);
-    const title = decode(pick(c, /class="title game_link">([\s\S]*?)<\/a>/));
-    const price = decode(pick(c, /class="price_value">([\s\S]*?)<\/div>/) || "");
-    const sale = decode(pick(c, /class="sale_tag">([\s\S]*?)<\/div>/) || "");
-    const description = decode(pick(c, /class="game_text"[^>]*>([\s\S]*?)<\/div>/) || "");
-    const cover = pick(c, /data-lazy_src="([^"]+)"/) || pick(c, /<img[^>]+src="([^"]+)"/) || "";
-    const gif = pick(c, /data-gif="([^"]+)"/) || "";
-    return { id, title, url, price: price || "Free", sale, description, cover, gif };
+// Đọc thuộc tính của một thẻ HTML, không phụ thuộc thứ tự thuộc tính
+function attrs(tag) {
+  const out = {};
+  for (const m of tag.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)) out[m[1]] = m[2] ?? m[3];
+  return out;
+}
+// Tìm thẻ đầu tiên có class chứa `cls`, trả về { attrs, inner }
+function findTag(html, cls) {
+  for (const m of html.matchAll(/<(\w+)(\s[^>]*)?>/g)) {
+    const a = attrs(m[2] || "");
+    if (!(a.class || "").split(/\s+/).includes(cls)) continue;
+    const start = m.index + m[0].length;
+    const end = html.indexOf(`</${m[1]}>`, start);
+    return { attrs: a, inner: end < 0 ? "" : html.slice(start, end) };
+  }
+  return null;
+}
+
+export function parseShop(html) {
+  // Mỗi ô sản phẩm bắt đầu bằng một thẻ có data-game_id
+  const starts = [...html.matchAll(/<div\s[^>]*data-game_id="(\d+)"[^>]*>/g)];
+  return starts.map((m, i) => {
+    const c = html.slice(m.index, starts[i + 1]?.index ?? html.length);
+    const titleTag = findTag(c, "title");
+    const img = [...c.matchAll(/<img\s[^>]*>/g)].map((x) => attrs(x[0]))[0] || {};
+    const gifTag = findTag(c, "gif_overlay");
+    return {
+      id: +m[1],
+      title: decode(titleTag?.inner || ""),
+      url: titleTag?.attrs.href || "",
+      price: decode(findTag(c, "price_value")?.inner || "") || "Free",
+      sale: decode(findTag(c, "sale_tag")?.inner || ""),
+      description: decode(findTag(c, "game_text")?.inner || ""),
+      cover: img["data-lazy_src"] || img.src || "",
+      gif: gifTag?.attrs["data-gif"] || "",
+    };
   });
 }
 
@@ -106,7 +130,9 @@ async function main() {
   console.log(`Đã ghi ${path.relative(process.cwd(), OUT)} (${items.length} asset).`);
 }
 
-main().catch((e) => {
-  console.error("Lỗi:", e.message);
-  process.exit(1);
-});
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((e) => {
+    console.error("Lỗi:", e.message);
+    process.exit(1);
+  });
+}
