@@ -1,8 +1,36 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-11T14:45:03.469Z",
+  "updated": "2026-12-13T13:00:18.240Z",
   "assets": [
+    {
+      "id": 5588797,
+      "title": "Reed Ferry Cast: 200 Chibi Wuxia",
+      "url": "https://hoantdz.itch.io/reed-ferry-cast-200-chibi-wuxia",
+      "price": "$1.99",
+      "sale": "-50%",
+      "description": "200 chibi wuxia characters with five expressions, 320 px sprites and 160 px avatars. Free sample included.",
+      "cover": "https://img.itch.zone/aW1nLzMzNzUwMjMzLmdpZg==/315x250%23c/NMK9M0.gif",
+      "gif": "https://img.itch.zone/aW1nLzMzNzUwMjMzLmdpZg==/original/bEhX4c.gif",
+      "tags": [
+        "2d",
+        "asset-pack",
+        "characters",
+        "chibi",
+        "chinese",
+        "emotes",
+        "fantasy",
+        "sprites",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$3.99",
+      "saleEnds": "2026-12-25 18:00:00",
+      "free": false,
+      "categories": [
+        "Characters & Monsters"
+      ]
+    },
     {
       "id": 5255192,
       "title": "680 Xianxia Battlers & Monsters",
