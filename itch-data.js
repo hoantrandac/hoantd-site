@@ -1,7 +1,7 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-17T05:31:29.335Z",
+  "updated": "2026-12-18T04:59:30.917Z",
   "assets": [
     {
       "id": 5599698,
@@ -33,13 +33,13 @@ window.ITCH = {
     },
     {
       "id": 5255192,
-      "title": "680 Xianxia Battlers & Monsters",
+      "title": "700 Xianxia Battlers & Monsters",
       "url": "https://hoantdz.itch.io/xianxia-card-battlers-150",
       "price": "$5.99",
       "sale": "-70%",
-      "description": "v1.3: 180 Heroes (newly repainted portraits & avatars) + 500 Monsters & Bosses + 500 VTT Tokens + 18 free sample.",
-      "cover": "https://img.itch.zone/aW1nLzMzNjM1MTc4LmdpZg==/315x250%23c/%2BvxFeh.gif",
-      "gif": "https://img.itch.zone/aW1nLzMzNjM1MTc4LmdpZg==/original/99hmqR.gif",
+      "description": "v1.4: 200 Heroes (+20 Winter Pass Wave 1) + 500 Monsters & VTT Tokens (2,860 PNGs) + 18 free sample.",
+      "cover": "https://img.itch.zone/aW1nLzM0MTAyOTYzLmdpZg==/315x250%23c/aWUpr0.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0MTAyOTYzLmdpZg==/original/RoktEr.gif",
       "tags": [
         "2d",
         "asset-pack",
@@ -61,13 +61,13 @@ window.ITCH = {
     },
     {
       "id": 5276903,
-      "title": "29,500 HD Icons — Wuxia & Xianxia",
+      "title": "32,000 HD Icons — Wuxia & Xianxia",
       "url": "https://hoantdz.itch.io/2000-hd-armor-icons-wuxia-xianxia",
       "price": "$8.99",
       "sale": "-70%",
-      "description": "9 linked domains: 100 equipment sets, 6k crafting, 80 sects, 10k skills & 1k W/E UI pairs (256/128/64px).",
-      "cover": "https://img.itch.zone/aW1nLzMzMTMyMjc1LmdpZg==/315x250%23c/RVvCdU.gif",
-      "gif": "https://img.itch.zone/aW1nLzMzMTMyMjc1LmdpZg==/original/t%2FMD6A.gif",
+      "description": "10 linked domains: 110 sets, 2.5k Winter/Lunar, 6k crafting, 80 sects, 10k skills, 1k UI pairs + HD Icon Studio.",
+      "cover": "https://img.itch.zone/aW1nLzM0MTAzMDc5LmdpZg==/315x250%23c/vWboM3.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0MTAzMDc5LmdpZg==/original/eRZ7a9.gif",
       "tags": [
         "2d",
         "equipment",
@@ -93,9 +93,9 @@ window.ITCH = {
       "url": "https://hoantdz.itch.io/xianxia-ornate-cards-uigui-live-card-maker",
       "price": "$1.19",
       "sale": "-70%",
-      "description": "v3.1: 15 Painted Realms, 3 Faction Frames & Backs, 6 Sample Battlers + Offline Maker + FREE Wuxia Card Studio R8.",
-      "cover": "https://img.itch.zone/aW1nLzMzODE0Njc1LmdpZg==/315x250%23c/C097nQ.gif",
-      "gif": "https://img.itch.zone/aW1nLzMzODE0Njc1LmdpZg==/original/AZ2E1r.gif",
+      "description": "v3.2: 15 Painted Realms, 3 Faction Frames & Backs, 6 Sample Battlers + Offline Maker + FREE Wuxia Card Studio R9.",
+      "cover": "https://img.itch.zone/aW1nLzM0MDkyMTgyLmdpZg==/315x250%23c/6bl70k.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0MDkyMTgyLmdpZg==/original/Hg%2BlXF.gif",
       "tags": [
         "2d",
         "deck-building",
@@ -173,11 +173,11 @@ window.ITCH = {
     },
     {
       "id": 5452854,
-      "title": "Wuxia VN Kit (28 Chars + BG + UI)",
+      "title": "Wuxia VN Complete Kit (28 Chars)",
       "url": "https://hoantdz.itch.io/wuxia-vn-complete-kit",
       "price": "$5.99",
       "sale": "-70%",
-      "description": "28 layered characters (3 poses x 8 expressions), 197 painted backgrounds, 3 Ren'Py GUI themes + playable demo.",
+      "description": "v1.1: 28 layered chars, 197 WebP BGs, 3 Ren'Py GUIs, Sprite Gallery + offline Character Studio (4 ZIPs, free demo).",
       "cover": "https://img.itch.zone/aW1nLzMyOTEyODg1LmdpZg==/315x250%23c/zTMH%2FH.gif",
       "gif": "https://img.itch.zone/aW1nLzMyOTEyODg1LmdpZg==/original/pV8mEr.gif",
       "tags": [
@@ -209,20 +209,7 @@ window.ITCH = {
       "description": "2 complete kits in one: Ember Court (out-of-battle) + Inkbound (19 SRPG battle screens), Godot 4 & Unity + free sample.",
       "cover": "https://img.itch.zone/aW1nLzMyOTY1MDQ3LmdpZg==/315x250%23c/6%2Btzuq.gif",
       "gif": "https://img.itch.zone/aW1nLzMyOTY1MDQ3LmdpZg==/original/TM3EUb.gif",
-      "tags": [
-        "2d",
-        "fantasy",
-        "godot",
-        "gui",
-        "hud",
-        "tactical-rpg",
-        "unity",
-        "user-interface",
-        "wuxia",
-        "xianxia"
-      ],
-      "originalPrice": "$8.99",
-      "saleEnds": "2027-01-05 16:59:00",
+      "tags": [],
       "free": false,
       "categories": [
         "UI & Visual Novel"
@@ -348,20 +335,7 @@ window.ITCH = {
       "description": "200 top-down pixel VTT arenas (600x450 to 2400x1800 Gridless/Hex/Square + Roll20 WebP) + free 6-map demo.",
       "cover": "https://img.itch.zone/aW1nLzMyOTQxNDIzLnBuZw==/315x250%23c/1l%2F7H2.png",
       "gif": "",
-      "tags": [
-        "2d",
-        "battlemap",
-        "fantasy",
-        "pixel-art",
-        "tabletop",
-        "tactical-rpg",
-        "top-down",
-        "vtt",
-        "wuxia",
-        "xianxia"
-      ],
-      "originalPrice": "$17.99",
-      "saleEnds": "2027-01-05 16:59:00",
+      "tags": [],
       "free": false,
       "categories": [
         "Maps & Backgrounds"
@@ -376,20 +350,7 @@ window.ITCH = {
       "description": "28 professions, 250 biome nodes, 150 stations, 3,780 recipes, Unity/Godot SDKs + 90 free sample.",
       "cover": "https://img.itch.zone/aW1nLzMzMDc0MjI4LmdpZg==/315x250%23c/nWYMTQ.gif",
       "gif": "https://img.itch.zone/aW1nLzMzMDc0MjI4LmdpZg==/original/8PE73t.gif",
-      "tags": [
-        "2d",
-        "alchemy",
-        "crafting",
-        "fantasy",
-        "farming",
-        "godot",
-        "icons",
-        "items",
-        "wuxia",
-        "xianxia"
-      ],
-      "originalPrice": "$9.99",
-      "saleEnds": "2027-01-05 16:59:00",
+      "tags": [],
       "free": false,
       "categories": [
         "Icons"
@@ -397,10 +358,10 @@ window.ITCH = {
     },
     {
       "id": 5588797,
-      "title": "Reed Ferry Cast: 200 Chibi Wuxia",
+      "title": "200 Chibi Wuxia NPCs",
       "url": "https://hoantdz.itch.io/reed-ferry-cast-200-chibi-wuxia",
-      "price": "$1.19",
-      "sale": "-70%",
+      "price": "Free",
+      "sale": "-100%",
       "description": "200 chibi wuxia characters with five expressions, 320 px sprites and 160 px avatars. Free sample included.",
       "cover": "https://img.itch.zone/aW1nLzMzNzUwMjMzLmdpZg==/315x250%23c/NMK9M0.gif",
       "gif": "https://img.itch.zone/aW1nLzMzNzUwMjMzLmdpZg==/original/bEhX4c.gif",
@@ -417,10 +378,11 @@ window.ITCH = {
         "xianxia"
       ],
       "originalPrice": "$3.99",
-      "saleEnds": "2027-01-05 16:59:00",
-      "free": false,
+      "saleEnds": "2026-12-20 16:59:00",
+      "free": true,
       "categories": [
-        "Characters & Monsters"
+        "Characters & Monsters",
+        "Free"
       ]
     },
     {
@@ -460,18 +422,7 @@ window.ITCH = {
       "description": "100% free 100 pixel-art battle backgrounds across 10 biomes (640x360 to 1920x1080 + RPG Maker) + sprite tester.",
       "cover": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/315x250%23c/1lsEUL.gif",
       "gif": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/original/Mxlc5q.gif",
-      "tags": [
-        "2d",
-        "backgrounds",
-        "battleback",
-        "fantasy",
-        "godot",
-        "jrpg",
-        "pixel-art",
-        "rpgmaker",
-        "wuxia",
-        "xianxia"
-      ],
+      "tags": [],
       "free": true,
       "categories": [
         "Maps & Backgrounds",
