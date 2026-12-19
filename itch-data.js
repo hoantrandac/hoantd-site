@@ -1,7 +1,7 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-18T04:59:30.917Z",
+  "updated": "2026-12-19T04:50:25.281Z",
   "assets": [
     {
       "id": 5599698,
@@ -209,7 +209,20 @@ window.ITCH = {
       "description": "2 complete kits in one: Ember Court (out-of-battle) + Inkbound (19 SRPG battle screens), Godot 4 & Unity + free sample.",
       "cover": "https://img.itch.zone/aW1nLzMyOTY1MDQ3LmdpZg==/315x250%23c/6%2Btzuq.gif",
       "gif": "https://img.itch.zone/aW1nLzMyOTY1MDQ3LmdpZg==/original/TM3EUb.gif",
-      "tags": [],
+      "tags": [
+        "2d",
+        "fantasy",
+        "godot",
+        "gui",
+        "hud",
+        "tactical-rpg",
+        "unity",
+        "user-interface",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$8.99",
+      "saleEnds": "2027-01-05 16:59:00",
       "free": false,
       "categories": [
         "UI & Visual Novel"
@@ -335,7 +348,20 @@ window.ITCH = {
       "description": "200 top-down pixel VTT arenas (600x450 to 2400x1800 Gridless/Hex/Square + Roll20 WebP) + free 6-map demo.",
       "cover": "https://img.itch.zone/aW1nLzMyOTQxNDIzLnBuZw==/315x250%23c/1l%2F7H2.png",
       "gif": "",
-      "tags": [],
+      "tags": [
+        "2d",
+        "battlemap",
+        "fantasy",
+        "maps",
+        "pixel-art",
+        "tactical-rpg",
+        "top-down",
+        "vtt",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$17.99",
+      "saleEnds": "2027-01-05 16:59:00",
       "free": false,
       "categories": [
         "Maps & Backgrounds"
@@ -350,7 +376,20 @@ window.ITCH = {
       "description": "28 professions, 250 biome nodes, 150 stations, 3,780 recipes, Unity/Godot SDKs + 90 free sample.",
       "cover": "https://img.itch.zone/aW1nLzMzMDc0MjI4LmdpZg==/315x250%23c/nWYMTQ.gif",
       "gif": "https://img.itch.zone/aW1nLzMzMDc0MjI4LmdpZg==/original/8PE73t.gif",
-      "tags": [],
+      "tags": [
+        "2d",
+        "alchemy",
+        "crafting",
+        "fantasy",
+        "farming",
+        "godot",
+        "icons",
+        "items",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$9.99",
+      "saleEnds": "2027-01-05 16:59:00",
       "free": false,
       "categories": [
         "Icons"
@@ -422,7 +461,18 @@ window.ITCH = {
       "description": "100% free 100 pixel-art battle backgrounds across 10 biomes (640x360 to 1920x1080 + RPG Maker) + sprite tester.",
       "cover": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/315x250%23c/1lsEUL.gif",
       "gif": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/original/Mxlc5q.gif",
-      "tags": [],
+      "tags": [
+        "2d",
+        "backgrounds",
+        "battleback",
+        "fantasy",
+        "godot",
+        "jrpg",
+        "pixel-art",
+        "rpgmaker",
+        "wuxia",
+        "xianxia"
+      ],
       "free": true,
       "categories": [
         "Maps & Backgrounds",
