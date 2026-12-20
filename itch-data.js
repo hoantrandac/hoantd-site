@@ -1,7 +1,7 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-19T04:50:25.281Z",
+  "updated": "2026-12-20T04:39:44.224Z",
   "assets": [
     {
       "id": 5599698,
@@ -317,9 +317,9 @@ window.ITCH = {
       "url": "https://hoantdz.itch.io/jianghu-atlas",
       "price": "$4.49",
       "sale": "-70%",
-      "description": "1,050 ink-wash landmarks (64-512px in 3 palettes), 20 layered SVG/PNG world maps, Map UI + free 36-landmark demo.",
-      "cover": "https://img.itch.zone/aW1nLzMyNzU3NDgxLnBuZw==/315x250%23c/LquPHk.png",
-      "gif": "",
+      "description": "1,050 ink-wash landmarks + 200 Burning/Ruined variants, 20 layered SVG/PNG world maps, Map UI & 36-item demo.",
+      "cover": "https://img.itch.zone/aW1nLzM0MjY2MjM2LmdpZg==/315x250%23c/7iFIVm.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0MjY2MjM2LmdpZg==/original/wno2Ez.gif",
       "tags": [
         "2d",
         "asset-pack",
@@ -341,19 +341,19 @@ window.ITCH = {
     },
     {
       "id": 5264649,
-      "title": "200 Wuxia Tactical Battlemaps",
+      "title": "400 Wuxia Tactical Battlemaps",
       "url": "https://hoantdz.itch.io/100-tactical-battle-maps-wuxia-xianxia",
       "price": "$5.39",
       "sale": "-70%",
-      "description": "200 top-down pixel VTT arenas (600x450 to 2400x1800 Gridless/Hex/Square + Roll20 WebP) + free 6-map demo.",
-      "cover": "https://img.itch.zone/aW1nLzMyOTQxNDIzLnBuZw==/315x250%23c/1l%2F7H2.png",
-      "gif": "",
+      "description": "400 top-down pixel VTT arenas (24x18 to 48x36, 1-ZIP WebP <5MB, PNG Masters & Hex Add-on) + 8-map free demo.",
+      "cover": "https://img.itch.zone/aW1nLzM0MjYxMzMyLmdpZg==/315x250%23c/C6WJ4G.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0MjYxMzMyLmdpZg==/original/AHOPfm.gif",
       "tags": [
         "2d",
         "battlemap",
         "fantasy",
-        "maps",
         "pixel-art",
+        "tabletop",
         "tactical-rpg",
         "top-down",
         "vtt",
