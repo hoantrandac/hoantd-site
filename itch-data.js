@@ -1,8 +1,35 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-20T04:39:44.224Z",
+  "updated": "2026-12-21T05:08:33.566Z",
   "assets": [
+    {
+      "id": 5285719,
+      "title": "FREE 384 Fantasy NPCs - Chinese Ming Dynasty",
+      "url": "https://hoantdz.itch.io/384-fantasy-npcs-chinese-ming-dynasty",
+      "price": "Free",
+      "sale": "",
+      "description": "384 Ming-inspired NPCs. Transparent PNGs, 24 sheets and pre-sliced icons",
+      "cover": "https://img.itch.zone/aW1nLzMxNzE5MTY4LnBuZw==/315x250%23c/VPXxjF.png",
+      "gif": "",
+      "tags": [
+        "2d",
+        "characters",
+        "chibi",
+        "chinese",
+        "fantasy",
+        "historical",
+        "pixel-art",
+        "rpg",
+        "sprites",
+        "wuxia"
+      ],
+      "free": true,
+      "categories": [
+        "Characters & Monsters",
+        "Free"
+      ]
+    },
     {
       "id": 5599698,
       "title": "Jianghu Village — Environment Kit",
@@ -264,20 +291,7 @@ window.ITCH = {
       "description": "1,008 Asian fantasy pixel monsters (32/64px) + 544 animated platformer enemies (Wave 2/4): 5 states, hitboxes, Godot 4.",
       "cover": "https://img.itch.zone/aW1nLzMzODk4NzI2LmdpZg==/315x250%23c/9gNpoA.gif",
       "gif": "https://img.itch.zone/aW1nLzMzODk4NzI2LmdpZg==/original/ACPEZI.gif",
-      "tags": [
-        "2d",
-        "enemies",
-        "fantasy",
-        "godot",
-        "monsters",
-        "pixel-art",
-        "rpgmaker",
-        "sprites",
-        "wuxia",
-        "xianxia"
-      ],
-      "originalPrice": "$6.99",
-      "saleEnds": "2027-01-05 16:59:00",
+      "tags": [],
       "free": false,
       "categories": [
         "Characters & Monsters"
@@ -399,8 +413,8 @@ window.ITCH = {
       "id": 5588797,
       "title": "200 Chibi Wuxia NPCs",
       "url": "https://hoantdz.itch.io/reed-ferry-cast-200-chibi-wuxia",
-      "price": "Free",
-      "sale": "-100%",
+      "price": "$1.19",
+      "sale": "-70%",
       "description": "200 chibi wuxia characters with five expressions, 320 px sprites and 160 px avatars. Free sample included.",
       "cover": "https://img.itch.zone/aW1nLzMzNzUwMjMzLmdpZg==/315x250%23c/NMK9M0.gif",
       "gif": "https://img.itch.zone/aW1nLzMzNzUwMjMzLmdpZg==/original/bEhX4c.gif",
@@ -417,11 +431,10 @@ window.ITCH = {
         "xianxia"
       ],
       "originalPrice": "$3.99",
-      "saleEnds": "2026-12-20 16:59:00",
-      "free": true,
+      "saleEnds": "2027-01-05 16:59:00",
+      "free": false,
       "categories": [
-        "Characters & Monsters",
-        "Free"
+        "Characters & Monsters"
       ]
     },
     {
@@ -461,18 +474,7 @@ window.ITCH = {
       "description": "100% free 100 pixel-art battle backgrounds across 10 biomes (640x360 to 1920x1080 + RPG Maker) + sprite tester.",
       "cover": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/315x250%23c/1lsEUL.gif",
       "gif": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/original/Mxlc5q.gif",
-      "tags": [
-        "2d",
-        "backgrounds",
-        "battleback",
-        "fantasy",
-        "godot",
-        "jrpg",
-        "pixel-art",
-        "rpgmaker",
-        "wuxia",
-        "xianxia"
-      ],
+      "tags": [],
       "free": true,
       "categories": [
         "Maps & Backgrounds",
@@ -509,12 +511,12 @@ window.ITCH = {
     },
     {
       "id": 5229298,
-      "title": "300 Xianxia Cultivation Icons",
+      "title": "600 Xianxia Cultivation Icons",
       "url": "https://hoantdz.itch.io/300-xianxia-eastern-fantasy-rpg-icons-cultivation-wuxia-asset-pack",
-      "price": "$0.89",
+      "price": "$1.79",
       "sale": "-70%",
-      "description": "300 transparent & framed cultivation icons across 12 categories (pills, herbs, talismans) + RPG Maker IconSet.",
-      "cover": "https://img.itch.zone/aW1nLzMxMzQ0Njc1LnBuZw==/315x250%23c/Cvd6w4.png",
+      "description": "600 transparent & framed cultivation icons across 12 categories (pills, herbs, talismans) + RPG Maker IconSet.",
+      "cover": "https://img.itch.zone/aW1nLzM0MzE3MDQzLnBuZw==/315x250%23c/87QOEd.png",
       "gif": "",
       "tags": [
         "2d",
@@ -528,7 +530,7 @@ window.ITCH = {
         "wuxia",
         "xianxia"
       ],
-      "originalPrice": "$2.99",
+      "originalPrice": "$5.99",
       "saleEnds": "2027-01-05 16:59:00",
       "free": false,
       "categories": [
@@ -544,20 +546,7 @@ window.ITCH = {
       "description": "500 transparent & framed Eastern weapon icons across 12 categories in 256/128/64/32px + RPG Maker IconSets.",
       "cover": "https://img.itch.zone/aW1nLzMxNDM3NzU2LnBuZw==/315x250%23c/Hk5W1T.png",
       "gif": "",
-      "tags": [
-        "2d",
-        "asset-pack",
-        "fantasy",
-        "icons",
-        "items",
-        "rpgmaker",
-        "sprites",
-        "weapons",
-        "wuxia",
-        "xianxia"
-      ],
-      "originalPrice": "$5.99",
-      "saleEnds": "2027-01-05 16:59:00",
+      "tags": [],
       "free": false,
       "categories": [
         "Icons"
