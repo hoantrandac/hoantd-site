@@ -1,7 +1,7 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-21T05:08:33.566Z",
+  "updated": "2026-12-22T06:24:33.701Z",
   "assets": [
     {
       "id": 5285719,
@@ -291,7 +291,20 @@ window.ITCH = {
       "description": "1,008 Asian fantasy pixel monsters (32/64px) + 544 animated platformer enemies (Wave 2/4): 5 states, hitboxes, Godot 4.",
       "cover": "https://img.itch.zone/aW1nLzMzODk4NzI2LmdpZg==/315x250%23c/9gNpoA.gif",
       "gif": "https://img.itch.zone/aW1nLzMzODk4NzI2LmdpZg==/original/ACPEZI.gif",
-      "tags": [],
+      "tags": [
+        "2d",
+        "enemies",
+        "fantasy",
+        "godot",
+        "monsters",
+        "pixel-art",
+        "rpgmaker",
+        "sprites",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$6.99",
+      "saleEnds": "2027-01-05 16:59:00",
       "free": false,
       "categories": [
         "Characters & Monsters"
@@ -474,7 +487,18 @@ window.ITCH = {
       "description": "100% free 100 pixel-art battle backgrounds across 10 biomes (640x360 to 1920x1080 + RPG Maker) + sprite tester.",
       "cover": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/315x250%23c/1lsEUL.gif",
       "gif": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/original/Mxlc5q.gif",
-      "tags": [],
+      "tags": [
+        "2d",
+        "backgrounds",
+        "battleback",
+        "fantasy",
+        "godot",
+        "jrpg",
+        "pixel-art",
+        "rpgmaker",
+        "wuxia",
+        "xianxia"
+      ],
       "free": true,
       "categories": [
         "Maps & Backgrounds",
@@ -546,7 +570,20 @@ window.ITCH = {
       "description": "500 transparent & framed Eastern weapon icons across 12 categories in 256/128/64/32px + RPG Maker IconSets.",
       "cover": "https://img.itch.zone/aW1nLzMxNDM3NzU2LnBuZw==/315x250%23c/Hk5W1T.png",
       "gif": "",
-      "tags": [],
+      "tags": [
+        "2d",
+        "asset-pack",
+        "fantasy",
+        "icons",
+        "items",
+        "rpgmaker",
+        "sprites",
+        "weapons",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$5.99",
+      "saleEnds": "2027-01-05 16:59:00",
       "free": false,
       "categories": [
         "Icons"
