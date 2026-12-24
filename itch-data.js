@@ -1,8 +1,36 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-22T06:24:33.701Z",
+  "updated": "2026-12-24T05:46:14.870Z",
   "assets": [
+    {
+      "id": 5731311,
+      "title": "72 Animated Xianxia Astral Avatars",
+      "url": "https://hoantdz.itch.io/xianxia-astral-avatars",
+      "price": "$7.49",
+      "sale": "-50%",
+      "description": "72 animated Xianxia Astral Avatars + 12 modular Aura VFX loops (864 combos, 48-frame loops, 512px & 256px).",
+      "cover": "https://img.itch.zone/aW1nLzM0Njc4NDQxLmdpZg==/315x250%23c/WCexJ2.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0Njc4NDQxLmdpZg==/original/S81rbF.gif",
+      "tags": [
+        "2d",
+        "animation",
+        "asset-pack",
+        "characters",
+        "chinese",
+        "cultivation",
+        "fantasy",
+        "sprites",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$14.99",
+      "saleEnds": "2026-12-31 15:49:00",
+      "free": false,
+      "categories": [
+        "Characters & Monsters"
+      ]
+    },
     {
       "id": 5285719,
       "title": "FREE 384 Fantasy NPCs - Chinese Ming Dynasty",
