@@ -1,8 +1,36 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-24T05:46:14.870Z",
+  "updated": "2026-12-25T05:36:51.506Z",
   "assets": [
+    {
+      "id": 5738041,
+      "title": "108 Animated Xianxia Divine Weapons",
+      "url": "https://hoantdz.itch.io/xianxia-divine-weapons",
+      "price": "$9.99",
+      "sale": "-50%",
+      "description": "108 animated Xianxia weapons + 24 modular VFX loops (2,592 combos) & offline WebGL2 Studio. 6 free demo weapons!",
+      "cover": "https://img.itch.zone/aW1nLzM0NzI1NDc5LmdpZg==/315x250%23c/SC9Uzs.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0NzI1NDc5LmdpZg==/original/RqtDrU.gif",
+      "tags": [
+        "2d",
+        "animation",
+        "asian",
+        "asset-pack",
+        "cultivation",
+        "fantasy",
+        "sprites",
+        "weapons",
+        "wuxia",
+        "xianxia"
+      ],
+      "originalPrice": "$19.99",
+      "saleEnds": "2026-12-31 15:49:00",
+      "free": false,
+      "categories": [
+        "Icons"
+      ]
+    },
     {
       "id": 5731311,
       "title": "72 Animated Xianxia Astral Avatars",
@@ -10,8 +38,8 @@ window.ITCH = {
       "price": "$7.49",
       "sale": "-50%",
       "description": "72 animated Xianxia Astral Avatars + 12 modular Aura VFX loops (864 combos, 48-frame loops, 512px & 256px).",
-      "cover": "https://img.itch.zone/aW1nLzM0Njc4NDQxLmdpZg==/315x250%23c/WCexJ2.gif",
-      "gif": "https://img.itch.zone/aW1nLzM0Njc4NDQxLmdpZg==/original/S81rbF.gif",
+      "cover": "https://img.itch.zone/aW1nLzM0Njg4MzgwLmdpZg==/315x250%23c/Fai9Mp.gif",
+      "gif": "https://img.itch.zone/aW1nLzM0Njg4MzgwLmdpZg==/original/16m6Nt.gif",
       "tags": [
         "2d",
         "animation",
