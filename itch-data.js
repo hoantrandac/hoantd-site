@@ -1,14 +1,43 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-25T05:36:51.506Z",
+  "updated": "2026-12-28T05:51:45.524Z",
   "assets": [
+    {
+      "id": 5784884,
+      "title": "Xianxia Cultivation RPG Kit",
+      "url": "https://hoantdz.itch.io/xianxia-cultivation-rpg",
+      "price": "$5.99",
+      "sale": "-70%",
+      "description": "180 animated characters, 60 effects, UI, icons and scenes for Godot or Unity.",
+      "cover": "https://img.itch.zone/aW1nLzM1MDQ3NjEyLmdpZg==/315x250%23c/Lyo55T.gif",
+      "gif": "https://img.itch.zone/aW1nLzM1MDQ3NjEyLmdpZg==/original/ClJnpU.gif",
+      "tags": [
+        "2d",
+        "animated",
+        "asset-pack",
+        "characters",
+        "cultivation",
+        "icons",
+        "monsters",
+        "rpg",
+        "user-interface",
+        "xianxia"
+      ],
+      "originalPrice": "$19.99",
+      "saleEnds": "2026-12-31 15:49:00",
+      "free": false,
+      "categories": [
+        "Icons",
+        "Characters & Monsters"
+      ]
+    },
     {
       "id": 5738041,
       "title": "108 Animated Xianxia Divine Weapons",
       "url": "https://hoantdz.itch.io/xianxia-divine-weapons",
-      "price": "$9.99",
-      "sale": "-50%",
+      "price": "$5.99",
+      "sale": "-70%",
       "description": "108 animated Xianxia weapons + 24 modular VFX loops (2,592 combos) & offline WebGL2 Studio. 6 free demo weapons!",
       "cover": "https://img.itch.zone/aW1nLzM0NzI1NDc5LmdpZg==/315x250%23c/SC9Uzs.gif",
       "gif": "https://img.itch.zone/aW1nLzM0NzI1NDc5LmdpZg==/original/RqtDrU.gif",
@@ -35,8 +64,8 @@ window.ITCH = {
       "id": 5731311,
       "title": "72 Animated Xianxia Astral Avatars",
       "url": "https://hoantdz.itch.io/xianxia-astral-avatars",
-      "price": "$7.49",
-      "sale": "-50%",
+      "price": "$4.49",
+      "sale": "-70%",
       "description": "72 animated Xianxia Astral Avatars + 12 modular Aura VFX loops (864 combos, 48-frame loops, 512px & 256px).",
       "cover": "https://img.itch.zone/aW1nLzM0Njg4MzgwLmdpZg==/315x250%23c/Fai9Mp.gif",
       "gif": "https://img.itch.zone/aW1nLzM0Njg4MzgwLmdpZg==/original/16m6Nt.gif",
@@ -536,13 +565,13 @@ window.ITCH = {
     },
     {
       "id": 5256455,
-      "title": "FREE 100 Wuxia Pixel Battlebacks",
+      "title": "FREE 200 Wuxia Pixel Battlebacks",
       "url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
       "price": "Free",
       "sale": "",
-      "description": "100% free 100 pixel-art battle backgrounds across 10 biomes (640x360 to 1920x1080 + RPG Maker) + sprite tester.",
-      "cover": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/315x250%23c/1lsEUL.gif",
-      "gif": "https://img.itch.zone/aW1nLzMyNjIwODM3LmdpZg==/original/Mxlc5q.gif",
+      "description": "100 new scenes! Get all 200 free pixel battlebacks in four sizes, plus an offline sprite tester for your RPG.",
+      "cover": "https://img.itch.zone/aW1nLzM1MDU4ODAzLmdpZg==/315x250%23c/nSQpP2.gif",
+      "gif": "https://img.itch.zone/aW1nLzM1MDU4ODAzLmdpZg==/original/08S8MY.gif",
       "tags": [
         "2d",
         "backgrounds",
