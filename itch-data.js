@@ -1,8 +1,36 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-28T05:51:45.524Z",
+  "updated": "2026-12-29T06:51:17.386Z",
   "assets": [
+    {
+      "id": 5803519,
+      "title": "Journey to the West - 81 Battlers",
+      "url": "https://hoantdz.itch.io/journey-to-the-west",
+      "price": "$5.99",
+      "sale": "-70%",
+      "description": "81 Eastern myth RPG battlers: static 2K RGBA, 24f idle loops & painted avatars. 6 free demo chars included.",
+      "cover": "https://img.itch.zone/aW1nLzM1MTcxMzI3LmdpZg==/315x250%23c/6w7XMD.gif",
+      "gif": "https://img.itch.zone/aW1nLzM1MTcxMzI3LmdpZg==/original/FqomTV.gif",
+      "tags": [
+        "2d",
+        "animated",
+        "asset-pack",
+        "characters",
+        "chinese",
+        "fantasy",
+        "mythology",
+        "portraits",
+        "sprites",
+        "xianxia"
+      ],
+      "originalPrice": "$19.99",
+      "saleEnds": "2026-12-31 15:49:00",
+      "free": false,
+      "categories": [
+        "Characters & Monsters"
+      ]
+    },
     {
       "id": 5784884,
       "title": "Xianxia Cultivation RPG Kit",
