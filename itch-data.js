@@ -1,7 +1,7 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-29T06:51:17.386Z",
+  "updated": "2026-12-31T05:55:51.349Z",
   "assets": [
     {
       "id": 5803519,
@@ -25,7 +25,7 @@ window.ITCH = {
         "xianxia"
       ],
       "originalPrice": "$19.99",
-      "saleEnds": "2026-12-31 15:49:00",
+      "saleEnds": "2027-01-02 15:49:00",
       "free": false,
       "categories": [
         "Characters & Monsters"
@@ -53,7 +53,7 @@ window.ITCH = {
         "xianxia"
       ],
       "originalPrice": "$19.99",
-      "saleEnds": "2026-12-31 15:49:00",
+      "saleEnds": "2027-01-02 15:49:00",
       "free": false,
       "categories": [
         "Icons",
@@ -82,7 +82,7 @@ window.ITCH = {
         "xianxia"
       ],
       "originalPrice": "$19.99",
-      "saleEnds": "2026-12-31 15:49:00",
+      "saleEnds": "2027-01-02 15:49:00",
       "free": false,
       "categories": [
         "Icons"
@@ -95,8 +95,8 @@ window.ITCH = {
       "price": "$4.49",
       "sale": "-70%",
       "description": "72 animated Xianxia Astral Avatars + 12 modular Aura VFX loops (864 combos, 48-frame loops, 512px & 256px).",
-      "cover": "https://img.itch.zone/aW1nLzM0Njg4MzgwLmdpZg==/315x250%23c/Fai9Mp.gif",
-      "gif": "https://img.itch.zone/aW1nLzM0Njg4MzgwLmdpZg==/original/16m6Nt.gif",
+      "cover": "https://img.itch.zone/aW1nLzM1NDU2MjEwLmdpZg==/315x250%23c/gF62JR.gif",
+      "gif": "https://img.itch.zone/aW1nLzM1NDU2MjEwLmdpZg==/original/v5Iaxa.gif",
       "tags": [
         "2d",
         "animation",
@@ -110,7 +110,7 @@ window.ITCH = {
         "xianxia"
       ],
       "originalPrice": "$14.99",
-      "saleEnds": "2026-12-31 15:49:00",
+      "saleEnds": "2027-01-02 15:49:00",
       "free": false,
       "categories": [
         "Characters & Monsters"
