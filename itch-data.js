@@ -1,7 +1,7 @@
 // FILE TỰ SINH bởi scripts/fetch-itch.mjs — đừng sửa tay, sẽ bị ghi đè.
 window.ITCH = {
   "shop": "https://hoantdz.itch.io",
-  "updated": "2026-12-31T05:55:51.349Z",
+  "updated": "2027-01-02T05:47:08.304Z",
   "assets": [
     {
       "id": 5803519,
@@ -20,8 +20,8 @@ window.ITCH = {
         "chinese",
         "fantasy",
         "mythology",
-        "portraits",
         "sprites",
+        "wuxia",
         "xianxia"
       ],
       "originalPrice": "$19.99",
@@ -401,9 +401,9 @@ window.ITCH = {
       "url": "https://hoantdz.itch.io/pixel-monster-asian",
       "price": "$2.09",
       "sale": "-70%",
-      "description": "1,008 Asian fantasy pixel monsters (32/64px) + 544 animated platformer enemies (Wave 2/4): 5 states, hitboxes, Godot 4.",
-      "cover": "https://img.itch.zone/aW1nLzMzODk4NzI2LmdpZg==/315x250%23c/9gNpoA.gif",
-      "gif": "https://img.itch.zone/aW1nLzMzODk4NzI2LmdpZg==/original/ACPEZI.gif",
+      "description": "1,008 Asian fantasy pixel monsters (32/64px) + 792 animated platformer enemies (Wave 3/4): 5 states, hitboxes, Godot 4.",
+      "cover": "https://img.itch.zone/aW1nLzM1NjgzODU2LmdpZg==/315x250%23c/rj5TD3.gif",
+      "gif": "https://img.itch.zone/aW1nLzM1NjgzODU2LmdpZg==/original/5kmyAZ.gif",
       "tags": [
         "2d",
         "enemies",
